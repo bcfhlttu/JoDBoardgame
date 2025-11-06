@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">jos</string>
+    <string name="title_activity_main">jos</string>
+    <string name="package_name">com.jos.app</string>
+    <string name="custom_url_scheme">com.jos.app</string>
+</resources>
